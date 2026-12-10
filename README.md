@@ -20,6 +20,7 @@ written from years of doing community, KOLs, events and BD for crypto, fintech a
 | 08 | [3 numbers, ignore the rest](playbook/08-metrics.md) | weekly actives, week-2 return, referral share |
 | 09 | [talk about compliance openly](playbook/09-trust-and-compliance.md) | one honest tax post > any campaign |
 | 10 | [be in the comments](playbook/10-be-in-the-comments.md) | founders replying in public is free growth |
+| 11 | [the retention checklist](playbook/11-retention-checklist.md) | trust is built in the boring moments |
 
 ## who this is for
 founders, marketers and community leads launching a crypto / web3 product for indian users with more hustle than budget.
